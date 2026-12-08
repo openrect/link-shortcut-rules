@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "engine": 1,
+  "guide": "Use catalog to inspect installed applications, action candidates and actual bindings. Preserve source and needsReview. Use propose to submit candidateIds and/or custom shortcuts, then ask the user to review the proposal in the desktop Shortcuts page. A proposal does not change saved actions. Do not inject keys, capture speech, change another app's preferences, or claim recognition success while configuring shortcuts. Read status to learn whether the user applied or rejected the proposal.",
+  "applications": [
+    {"id":"doubao","name":"豆包输入法","bundleIds":["com.bytedance.inputmethod.doubaoime"],"windowsNames":["doubaoime"],"menus":[]},
+    {"id":"codex","name":"Codex","bundleIds":["com.openai.codex"],"windowsNames":["codex"],"menus":["New Chat","New Conversation","新建对话","新建聊天"]},
+    {"id":"claude","name":"Claude","bundleIds":["com.anthropic.claudefordesktop"],"windowsNames":["claude"],"menus":["New Chat","新建对话","新建聊天"]},
+    {"id":"cursor","name":"Cursor","bundleIds":["com.todesktop.230313mzl4w4u92"],"windowsNames":["cursor"],"menus":["New Chat","新建聊天"]}
+  ],
+  "actions": [
+    {"id":"copy","app":"system","platform":"macos","name":"复制","keys":["Meta","C"]},
+    {"id":"paste","app":"system","platform":"macos","name":"粘贴","keys":["Meta","V"]},
+    {"id":"undo","app":"system","platform":"macos","name":"撤销","keys":["Meta","Z"]},
+    {"id":"select-all","app":"system","platform":"macos","name":"全选","keys":["Meta","A"]},
+    {"id":"copy","app":"system","platform":"windows","name":"复制","keys":["Control","C"]},
+    {"id":"paste","app":"system","platform":"windows","name":"粘贴","keys":["Control","V"]},
+    {"id":"undo","app":"system","platform":"windows","name":"撤销","keys":["Control","Z"]},
+    {"id":"select-all","app":"system","platform":"windows","name":"全选","keys":["Control","A"]},
+    {"id":"doubao-hold","app":"doubao","platform":"macos","name":"豆包按住说话","keys":["Fn"],"microphone":true,"holdKeys":["Fn"],"interaction":{"trigger":"hold","pressCount":1,"voiceTarget":"doubao"}},
+    {"id":"doubao-handsfree","app":"doubao","platform":"macos","name":"豆包免按语音","keys":["AltRight"],"microphone":true,"interaction":{"trigger":"tap","pressCount":1,"voiceTarget":"doubao"}}
+  ]
+}
